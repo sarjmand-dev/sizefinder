@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T01:47:41.559Z",
+ "generatedAt": "2026-12-07T01:54:17.060Z",
  "source": "https://lovewearz.com",
  "scanned": 175,
  "products": [
@@ -88,14 +88,14 @@
      "c": "زرشکی",
      "s": "80",
      "p": 483750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX123?variant=390"
     },
     {
      "c": "زرشکی",
      "s": "85",
      "p": 483750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX123?variant=391"
     },
     {
@@ -193,7 +193,7 @@
      "c": "طوسی",
      "s": "75",
      "p": 483750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX123?variant=405"
     },
     {
@@ -1136,7 +1136,7 @@
      "c": "طوسی",
      "s": "85",
      "p": 663750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX1213?variant=455"
     },
     {
@@ -1150,7 +1150,7 @@
      "c": "سرمه ای",
      "s": "85",
      "p": 663750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX1213?variant=457"
     },
     {
@@ -1178,7 +1178,7 @@
      "c": "سرمه ای",
      "s": "80",
      "p": 663750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX1213?variant=461"
     },
     {
@@ -2076,7 +2076,7 @@
      "c": "کرم",
      "s": "75",
      "p": 468000,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/hnx007?variant=514"
     },
     {
@@ -7174,7 +7174,7 @@
      "c": "",
      "s": "اجری",
      "p": 903750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/P223?variant=947"
     },
     {

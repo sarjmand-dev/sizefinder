@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:54:17.060Z",
+ "generatedAt": "2026-12-10T02:21:45.604Z",
  "source": "https://lovewearz.com",
  "scanned": 175,
  "products": [
@@ -1199,7 +1199,7 @@
      "c": "طوسی",
      "s": "75",
      "p": 663750,
-     "a": false,
+     "a": true,
      "url": "https://lovewearz.com/product/HNX1213?variant=464"
     },
     {
@@ -1992,7 +1992,7 @@
      "c": "صورتی",
      "s": "90",
      "p": 497250,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/hnx098?variant=513"
     }
    ],
@@ -7174,7 +7174,7 @@
      "c": "",
      "s": "اجری",
      "p": 903750,
-     "a": false,
+     "a": true,
      "url": "https://lovewearz.com/product/P223?variant=947"
     },
     {

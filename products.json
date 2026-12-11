@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T02:21:45.604Z",
+ "generatedAt": "2026-12-11T02:15:27.245Z",
  "source": "https://lovewearz.com",
  "scanned": 175,
  "products": [
@@ -102,7 +102,7 @@
      "c": "زرشکی",
      "s": "90",
      "p": 483750,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/HNX123?variant=392"
     },
     {
@@ -2097,7 +2097,7 @@
      "c": "کرم",
      "s": "90",
      "p": 468000,
-     "a": true,
+     "a": false,
      "url": "https://lovewearz.com/product/hnx007?variant=517"
     }
    ],
